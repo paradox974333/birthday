@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Forever My Sister - Timeline</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:wght@400..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#e1e1f5",
+                        "surface-dim": "#dbdad6",
+                        "on-primary-fixed-variant": "#613d3e",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#d4c2c2",
+                        "on-secondary-container": "#626374",
+                        "primary-fixed-dim": "#ecbaba",
+                        "primary-fixed": "#ffdad9",
+                        "inverse-surface": "#30312e",
+                        "on-background": "#1b1c1a",
+                        "primary": "#7b5455",
+                        "surface-container-highest": "#e4e2de",
+                        "surface-variant": "#e4e2de",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffd9dd",
+                        "inverse-on-surface": "#f2f0ed",
+                        "on-secondary-fixed": "#191b29",
+                        "outline": "#827473",
+                        "on-tertiary-fixed": "#3a0915",
+                        "surface-bright": "#fbf9f5",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#eae8e4",
+                        "primary-container": "#f4c2c2",
+                        "surface-tint": "#7b5455",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f5f3ef",
+                        "on-primary-fixed": "#2f1314",
+                        "inverse-primary": "#ecbaba",
+                        "tertiary-container": "#ffbdc5",
+                        "surface": "#fbf9f5",
+                        "on-tertiary-container": "#84444f",
+                        "on-surface-variant": "#504444",
+                        "tertiary-fixed-dim": "#ffb2bc",
+                        "on-secondary-fixed-variant": "#444655",
+                        "surface-container": "#efeeea",
+                        "secondary-fixed-dim": "#c5c5d8",
+                        "tertiary": "#8c4b55",
+                        "secondary": "#5c5d6e",
+                        "on-primary-container": "#734e4e",
+                        "secondary-fixed": "#e1e1f5",
+                        "on-tertiary-fixed-variant": "#70343e",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1c1a",
+                        "background": "#fbf9f5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-padding": "24px",
+                        "glass-padding": "20px",
+                        "section-margin": "40px",
+                        "element-gap": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Playfair Display"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-sm": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "title-md": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Ambient animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0) scale(1); opacity: 0.5; }
+            50% { transform: translateY(-10px) scale(1.1); opacity: 0.8; }
+        }
+        .sparkle-1 { animation: float 6s ease-in-out infinite; }
+        .sparkle-2 { animation: float 8s ease-in-out infinite 2s; }
+        .sparkle-3 { animation: float 7s ease-in-out infinite 1s; }
+        
+        /* Hide scrollbar for cleaner look */
+        ::-webkit-scrollbar { width: 0px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-lg min-h-screen relative overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Atmospheric Background Gradient -->
+<div class="fixed inset-0 pointer-events-none -z-10 bg-gradient-to-b from-surface via-surface-container-low to-primary-container/20"></div>
+<!-- Floating Decorative Sparkles -->
+<div class="fixed top-1/4 left-[10%] w-3 h-3 rounded-full bg-primary/20 blur-[2px] sparkle-1 pointer-events-none"></div>
+<div class="fixed top-2/3 right-[15%] w-4 h-4 rounded-full bg-primary/30 blur-[3px] sparkle-2 pointer-events-none"></div>
+<div class="fixed top-1/2 left-[80%] w-2 h-2 rounded-full bg-tertiary/20 blur-[1px] sparkle-3 pointer-events-none"></div>
+<!-- Navigation Drawer (Hidden by default, structure provided) -->
+<nav class="fixed top-0 left-0 h-full w-80 bg-surface z-[60] shadow-[20px_0_60px_rgba(123,84,85,0.1)] flex flex-col py-8 transform -translate-x-full transition-transform duration-500 cubic-bezier(0.4,0,0.2,1)" id="nav-drawer">
+<div class="px-6 mb-8 flex flex-col items-start">
+<div class="w-16 h-16 rounded-full overflow-hidden mb-4 border-2 border-primary/20 shadow-md">
+<img alt="Sister Portrait" class="w-full h-full object-cover" data-alt="A vintage-style portrait of two young sisters looking at each other affectionately. Soft, glowing natural light, dreamlike atmosphere, warm pastel tones matching the UI's cream and blush pink palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt3rXw_nvF8W2l12cvpHCrB2UcaDRtlGtNUQgpAiqYXHCCe_Vy3phY9TEAs1U-6hd8TxRG9OVdYylmR3ce5lX-He0wrJMZXNuw0pkVE-f5fjCQuI-sWqDxV0f4Getdm4byz42m9lV_3YOI8b3GNmAfmxqkubef1Yo8OLu1IbldDVTUdDgSa5koovJvsraq6w122EXOfPMGFrI9qk3A_SK9vNcOBXBIz_TH8LghfgE_jAJfyr_2MgQ4M5GaOSAWKaNtFTSDeov25DU"/>
+</div>
+<h2 class="font-title-md text-title-md text-primary mb-1">Forever My Sister</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">A Digital Keepsake</p>
+<span class="font-label-caps text-label-caps text-outline mt-2">Est. 1995</span>
+</div>
+<ul class="flex-1 overflow-y-auto">
+<li class="mb-2">
+<a class="flex items-center px-6 py-4 bg-primary-container/30 text-primary font-bold rounded-r-full mr-4 hover:bg-secondary-container/20 transition-all" href="timeline.html">
+<span class="material-symbols-outlined mr-4" data-icon="home_max" data-weight="fill">home_max</span>
+<span class="font-title-md text-title-md">Home</span>
+</a>
+</li>
+<li class="mb-2">
+<a class="flex items-center px-6 py-4 text-on-surface-variant hover:bg-secondary-container/20 transition-all mr-4 rounded-r-full" href="page1.html">
+<span class="material-symbols-outlined mr-4" data-icon="stars">stars</span>
+<span class="font-title-md text-title-md">Unique</span>
+</a>
+</li>
+<li class="mb-2">
+<a class="flex items-center px-6 py-4 text-on-surface-variant hover:bg-secondary-container/20 transition-all mr-4 rounded-r-full" href="page2.html">
+<span class="material-symbols-outlined mr-4" data-icon="favorite">favorite</span>
+<span class="font-title-md text-title-md">Gallery</span>
+</a>
+</li>
+<li class="mb-2">
+<a class="flex items-center px-6 py-4 text-on-surface-variant hover:bg-secondary-container/20 transition-all mr-4 rounded-r-full" href="page3.html">
+<span class="material-symbols-outlined mr-4" data-icon="photo_library">photo_library</span>
+<span class="font-title-md text-title-md">Memories</span>
+</a>
+</li>
+<li class="mb-2">
+<a class="flex items-center px-6 py-4 text-on-surface-variant hover:bg-secondary-container/20 transition-all mr-4 rounded-r-full" href="page4.html">
+<span class="material-symbols-outlined mr-4" data-icon="mail">mail</span>
+<span class="font-title-md text-title-md">Letter</span>
+</a>
+</li>
+<li class="mb-2">
+<a class="flex items-center px-6 py-4 text-on-surface-variant hover:bg-secondary-container/20 transition-all mr-4 rounded-r-full" href="page5.html">
+<span class="material-symbols-outlined mr-4" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-title-md text-title-md">Wishes</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Backdrop for Drawer -->
+<div class="fixed inset-0 bg-on-background/20 backdrop-blur-sm z-[55] hidden opacity-0 transition-opacity duration-300" id="drawer-backdrop"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-[24px] h-16 bg-surface/40 backdrop-blur-xl border-b border-outline-variant/30 shadow-[0_4px_30px_rgba(123,84,85,0.1)]">
+<button aria-label="Menu" class="text-primary hover:bg-primary-container/20 p-2 rounded-full transition-colors active:scale-95 duration-300 ease-out" id="menu-btn">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-title-md text-title-md tracking-widest text-primary text-center absolute left-1/2 transform -translate-x-1/2 pointer-events-none">Forever My Sister</h1>
+<button aria-label="Favorite" class="text-primary hover:bg-primary-container/20 p-2 rounded-full transition-colors active:scale-95 duration-300 ease-out">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</header>
+<!-- Main Content: The Timeline -->
+<main class="pt-24 pb-32 md:pb-24 px-[24px] max-w-5xl mx-auto relative min-h-screen">
+<!-- Header Section -->
+<div class="text-center mb-[40px] mt-4 relative">
+<h2 class="font-display-lg text-display-lg md:text-[64px] text-primary mb-2 opacity-90">Our Journey</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mx-auto italic">A woven thread of shared whispers, scraped knees, and endless laughter.</p>
+<div class="w-12 h-px bg-primary/40 mx-auto mt-6"></div>
+</div>
+<!-- Timeline Track Container -->
+<div class="relative w-full">
+<!-- The delicate rose gold line -->
+<div class="absolute left-8 md:left-1/2 top-4 bottom-0 w-[1px] bg-gradient-to-b from-primary/50 via-primary/30 to-transparent transform md:-translate-x-1/2 shadow-[0_0_8px_rgba(123,84,85,0.2)] z-0"></div>
+<!-- Memory Node 1 -->
+<div class="relative flex flex-col md:flex-row items-center justify-between w-full mb-[40px] z-10 group">
+<!-- Mobile Date (Hidden on Desktop) -->
+<div class="md:hidden flex w-full pl-16 mb-2">
+<span class="font-label-caps text-label-caps text-primary tracking-widest bg-primary-container/30 px-3 py-1 rounded-full">Princess Born 2001</span>
+</div>
+<!-- Desktop Date (Left side) -->
+<div class="hidden md:flex w-5/12 justify-end pr-8">
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase opacity-80 group-hover:opacity-100 transition-opacity">Princess Born 2001</span>
+</div>
+<!-- The Node -->
+<div class="absolute left-8 md:left-1/2 w-3 h-3 bg-white border-2 border-primary rounded-full transform -translate-x-1/2 shadow-[0_0_15px_rgba(123,84,85,0.4)] group-hover:scale-125 transition-transform duration-300"></div>
+<!-- The Content Card (Right side) -->
+<div class="w-full md:w-5/12 pl-16 md:pl-8 flex justify-start">
+<div class="bg-white/40 backdrop-blur-[20px] border border-primary/20 rounded-[0.75rem] p-[20px] w-full shadow-[0_8px_32px_rgba(123,84,85,0.05)] hover:shadow-[0_8px_32px_rgba(123,84,85,0.1)] transition-shadow duration-500 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary/5 rounded-full blur-2xl -mr-10 -mt-10 pointer-events-none"></div>
+<div class="aspect-square w-full rounded-lg overflow-hidden mb-4 border border-white/50 shadow-inner">
+<img alt="Childhood Memory" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Two little girls running through a sunlit meadow full of tall grass and wildflowers. Vintage film camera aesthetic, soft focus, bright warm golden hour lighting, evoking feelings of innocent childhood nostalgia and feminine grace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjaaWCEjqjekoZZGTUho-BsTo-WoOOKdAwNrnuAh_Lb7-0Yfd4HArzv6RL5atrJFCpHh56W-t-DEV-GDfNU_FdNaEwEW6chDb1NazdQ9K1cxWwvldhmDF5U482ZHDzaWcJYTQniVQ-s89jJZ1Sq9cNBgqh-_eUOTs4O3iTvJsDNtLVzWRV0H3eQJ-K-Ba2qD9CUtbHjcTSKFP2wNMXnZJiFY41IZAvOL9h-lrClLiJO84yI-KYttu6PwkDRKQv5J5ylwI_kP7rZeI"/>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">The day our little princess arrived. A gift from heaven that filled our home with new joy and a lifetime of shared dreams beginning with a father's embrace.</p>
+</div>
+</div>
+</div>
+<!-- Memory Node 2 -->
+<div class="relative flex flex-col md:flex-row items-center justify-between w-full mb-[40px] z-10 group">
+<!-- Mobile Date -->
+<div class="md:hidden flex w-full pl-16 mb-2">
+<span class="font-label-caps text-label-caps text-primary tracking-widest bg-primary-container/30 px-3 py-1 rounded-full">My Fav</span>
+</div>
+<!-- The Content Card (Left side on Desktop) -->
+<div class="w-full md:w-5/12 pl-16 md:pl-0 md:pr-8 flex justify-end order-last md:order-first">
+<div class="bg-white/40 backdrop-blur-[20px] border border-primary/20 rounded-[0.75rem] p-[20px] w-full shadow-[0_8px_32px_rgba(123,84,85,0.05)] hover:shadow-[0_8px_32px_rgba(123,84,85,0.1)] transition-shadow duration-500 relative overflow-hidden">
+<div class="absolute bottom-0 left-0 w-32 h-32 bg-tertiary-container/10 rounded-full blur-2xl -ml-10 -mb-10 pointer-events-none"></div>
+<div class="aspect-[4/3] w-full rounded-lg overflow-hidden mb-4 border border-white/50 shadow-inner">
+<img alt="Teenage Memory" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Two teenage girls sharing headphones, sitting on the floor of a messy bedroom surrounded by CDs and magazines. Soft indoor lighting, hazy nostalgic aesthetic, muted pastel colors fitting the blush and cream design palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT8T_W3TT_JMYSK_0v9zIxetR-zM7d4aSRMjXh9Lzt0SoS5UhevLvyLnrhNT33lVb8rTqqL7XO3MfYeRwB1lDWPHsz3Te7STx2hNUvfcROEnHufObUi3jKL2HrqYkQgZIIwsQV6ng8xIY-FjWAy_EGAA4pXacVlPM0d_St8BOSAPlRJBLGqVu9svXtwAuJkVP4vihXgeOFHy7_IQlAb0NKrZ7lDDEu_dA3dvBLIjWqS5F0SnAEpK-7GP-zqw19H0Euj7dAB8BFjN8"/>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">Looking like a little doll in your favorite pink dress. This remains my absolute favorite memory of you�pure innocence and that unmistakable sparkle in your eyes.</p>
+</div>
+</div>
+<!-- The Node -->
+<div class="absolute left-8 md:left-1/2 w-3 h-3 bg-white border-2 border-primary rounded-full transform -translate-x-1/2 shadow-[0_0_15px_rgba(123,84,85,0.4)] group-hover:scale-125 transition-transform duration-300"></div>
+<!-- Desktop Date (Right side) -->
+<div class="hidden md:flex w-5/12 justify-start pl-8">
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase opacity-80 group-hover:opacity-100 transition-opacity">My Fav</span>
+</div>
+</div>
+<!-- Memory Node 3 -->
+<div class="relative flex flex-col md:flex-row items-center justify-between w-full mb-[40px] z-10 group">
+<!-- Mobile Date -->
+<div class="md:hidden flex w-full pl-16 mb-2">
+<span class="font-label-caps text-label-caps text-primary tracking-widest bg-primary-container/30 px-3 py-1 rounded-full">Us Together</span>
+</div>
+<!-- Desktop Date (Left side) -->
+<div class="hidden md:flex w-5/12 justify-end pr-8">
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase opacity-80 group-hover:opacity-100 transition-opacity">Us Together</span>
+</div>
+<!-- The Node -->
+<div class="absolute left-8 md:left-1/2 w-3 h-3 bg-white border-2 border-primary rounded-full transform -translate-x-1/2 shadow-[0_0_15px_rgba(123,84,85,0.4)] group-hover:scale-125 transition-transform duration-300"></div>
+<!-- The Content Card (Right side) -->
+<div class="w-full md:w-5/12 pl-16 md:pl-8 flex justify-start">
+<div class="bg-white/40 backdrop-blur-[20px] border border-primary/20 rounded-[0.75rem] p-[20px] w-full shadow-[0_8px_32px_rgba(123,84,85,0.05)] hover:shadow-[0_8px_32px_rgba(123,84,85,0.1)] transition-shadow duration-500 relative overflow-hidden">
+<div class="absolute top-1/2 right-1/2 w-40 h-40 bg-surface-tint/5 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+<div class="aspect-[3/4] w-full rounded-lg overflow-hidden mb-4 border border-white/50 shadow-inner">
+<img alt="Graduation/Adult Memory" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Two young adult women hugging tightly in a warmly lit cafe. They are dressed elegantly. The scene is shot through a window with slight reflections, adding a layer of glassmorphism naturally. Soft pink and cream tones dominate the lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvGWg93mvr2xPEuGS8xh5C7ZZqEL6xlZcHkHWWS4qy0IoicCOm7zOwYV1RQTiIC1pKodcW-cabtO0nfVFhiqe6-4iCOPOXxE_ZQS4eEK1ekI2cglOve054bAdNCYDEvxwJNN3SXHjB65Hie1JR8d-mIEB1MAucPLwilks6z4SlyQNvcIoZ4E14dk7DZxYN3E3cXRReH0Nz5xYFtaYz7R4m5edylOUEbnLXEL_vXyyjCmL8yJC_2ew6_pGvLuWPzJfxllNDk5dKYKE"/>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">Side by side or miles apart, we are sisters connected by the heart. Through every season, our bond only grows stronger and more beautiful with time.</p>
+</div>
+</div>
+</div>
+<!-- End of Timeline Marker -->
+<div class="relative flex justify-center w-full mt-12 z-10">
+<div class="absolute left-8 md:left-1/2 w-2 h-2 bg-primary/50 rounded-full transform -translate-x-1/2"></div>
+<div class="absolute left-8 md:left-1/2 top-4 w-1 h-1 bg-primary/30 rounded-full transform -translate-x-1/2"></div>
+<div class="absolute left-8 md:left-1/2 top-7 w-0.5 h-0.5 bg-primary/20 rounded-full transform -translate-x-1/2"></div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-4 bg-surface/40 backdrop-blur-2xl border-t border-outline-variant/20 shadow-[0_-8px_32px_rgba(123,84,85,0.15)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center bg-primary-container/40 text-on-primary-container rounded-full p-3 shadow-[0_0_15px_rgba(123,84,85,0.3)] scale-110 duration-300" href="timeline.html">
+<span class="material-symbols-outlined" data-icon="home_max" data-weight="fill" style="font-variation-settings: 'FILL' 1;">home_max</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 p-3 hover:text-primary transition-all duration-500 group" href="page1.html">
+<span class="material-symbols-outlined group-active:scale-95 transition-transform" data-icon="stars" style="font-variation-settings: 'FILL' 0;">stars</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 p-3 hover:text-primary transition-all duration-500 group" href="page2.html">
+<span class="material-symbols-outlined group-active:scale-95 transition-transform" data-icon="favorite" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 p-3 hover:text-primary transition-all duration-500 group" href="page3.html">
+<span class="material-symbols-outlined group-active:scale-95 transition-transform" data-icon="photo_library" style="font-variation-settings: 'FILL' 0;">photo_library</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 p-3 hover:text-primary transition-all duration-500 group" href="page4.html">
+<span class="material-symbols-outlined group-active:scale-95 transition-transform" data-icon="mail" style="font-variation-settings: 'FILL' 0;">mail</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 p-3 hover:text-primary transition-all duration-500 group" href="page5.html">
+<span class="material-symbols-outlined group-active:scale-95 transition-transform" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 0;">auto_awesome</span>
+</a>
+</nav>
+<!-- JS for Drawer Interaction -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('menu-btn');
+            const drawer = document.getElementById('nav-drawer');
+            const backdrop = document.getElementById('drawer-backdrop');
+
+            function toggleDrawer() {
+                const isOpen = !drawer.classList.contains('-translate-x-full');
+                if (isOpen) {
+                    drawer.classList.add('-translate-x-full');
+                    backdrop.classList.add('opacity-0');
+                    setTimeout(() => backdrop.classList.add('hidden'), 300);
+                } else {
+                    backdrop.classList.remove('hidden');
+                    // Small delay to allow display:block to apply before animating opacity
+                    setTimeout(() => backdrop.classList.remove('opacity-0'), 10);
+                    drawer.classList.remove('-translate-x-full');
+                }
+            }
+
+            menuBtn.addEventListener('click', toggleDrawer);
+            backdrop.addEventListener('click', toggleDrawer);
+        });
+    </script>
+</body></html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cherished Memories - Forever My Sister</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:wght@400..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#e1e1f5",
+                        "surface-dim": "#dbdad6",
+                        "on-primary-fixed-variant": "#613d3e",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#d4c2c2",
+                        "on-secondary-container": "#626374",
+                        "primary-fixed-dim": "#ecbaba",
+                        "primary-fixed": "#ffdad9",
+                        "inverse-surface": "#30312e",
+                        "on-background": "#1b1c1a",
+                        "primary": "#7b5455",
+                        "surface-container-highest": "#e4e2de",
+                        "surface-variant": "#e4e2de",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffd9dd",
+                        "inverse-on-surface": "#f2f0ed",
+                        "on-secondary-fixed": "#191b29",
+                        "outline": "#827473",
+                        "on-tertiary-fixed": "#3a0915",
+                        "surface-bright": "#fbf9f5",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#eae8e4",
+                        "primary-container": "#f4c2c2",
+                        "surface-tint": "#7b5455",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f5f3ef",
+                        "on-primary-fixed": "#2f1314",
+                        "inverse-primary": "#ecbaba",
+                        "tertiary-container": "#ffbdc5",
+                        "surface": "#fbf9f5",
+                        "on-tertiary-container": "#84444f",
+                        "on-surface-variant": "#504444",
+                        "tertiary-fixed-dim": "#ffb2bc",
+                        "on-secondary-fixed-variant": "#444655",
+                        "surface-container": "#efeeea",
+                        "secondary-fixed-dim": "#c5c5d8",
+                        "tertiary": "#8c4b55",
+                        "secondary": "#5c5d6e",
+                        "on-primary-container": "#734e4e",
+                        "secondary-fixed": "#e1e1f5",
+                        "on-tertiary-fixed-variant": "#70343e",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1c1a",
+                        "background": "#fbf9f5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-padding": "24px",
+                        "glass-padding": "20px",
+                        "section-margin": "40px",
+                        "element-gap": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Playfair Display"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-sm": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "title-md": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .float-anim { animation: float 5s ease-in-out infinite; }
+        .float-anim-delayed { animation: float 6s ease-in-out infinite 1.5s; }
+    </style>
+<style>
+    body { min-height: max(884px, 100dvh); }
+</style>
+</head>
+<body class="bg-background text-on-surface font-body-lg min-h-screen overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Ambient Background -->
+<div class="fixed inset-0 pointer-events-none -z-10 bg-gradient-to-b from-surface via-surface-container-low to-primary-container/20"></div>
+<div class="fixed top-1/4 left-[8%] w-3 h-3 rounded-full bg-primary/20 blur-[2px] float-anim pointer-events-none"></div>
+<div class="fixed top-3/4 right-[12%] w-4 h-4 rounded-full bg-primary/30 blur-[3px] float-anim-delayed pointer-events-none"></div>
+<div class="fixed top-1/3 left-[85%] w-2 h-2 rounded-full bg-tertiary/20 blur-[1px] float-anim pointer-events-none"></div>
+
+<!-- Desktop Top Nav -->
+<header class="hidden md:flex fixed top-0 left-0 w-full z-50 items-center justify-between px-container-padding h-16 bg-surface/60 backdrop-blur-xl border-b border-outline-variant/30 shadow-[0_4px_30px_rgba(123,84,85,0.08)]">
+  <div class="flex items-center gap-1">
+    <a href="timeline.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant/70 hover:bg-primary-container/20 hover:text-primary transition-all font-label-caps text-label-caps uppercase tracking-wider">
+      <span class="material-symbols-outlined text-[18px]">home_max</span>Home
+    </a>
+    <a href="page1.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant/70 hover:bg-primary-container/20 hover:text-primary transition-all font-label-caps text-label-caps uppercase tracking-wider">
+      <span class="material-symbols-outlined text-[18px]">stars</span>Unique
+    </a>
+    <a href="page2.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant/70 hover:bg-primary-container/20 hover:text-primary transition-all font-label-caps text-label-caps uppercase tracking-wider">
+      <span class="material-symbols-outlined text-[18px]">favorite</span>Gallery
+    </a>
+    <a href="page3.html" class="flex items-center gap-2 px-3 py-2 rounded-lg bg-primary-container/30 text-primary font-bold transition-all font-label-caps text-label-caps uppercase tracking-wider">
+      <span class="material-symbols-outlined text-[18px]">photo_library</span>Memories
+    </a>
+    <a href="page4.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant/70 hover:bg-primary-container/20 hover:text-primary transition-all font-label-caps text-label-caps uppercase tracking-wider">
+      <span class="material-symbols-outlined text-[18px]">mail</span>Letter
+    </a>
+    <a href="page5.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-on-surface-variant/70 hover:bg-primary-container/20 hover:text-primary transition-all font-label-caps text-label-caps uppercase tracking-wider">
+      <span class="material-symbols-outlined text-[18px]">auto_awesome</span>Wishes
+    </a>
+  </div>
+  <span class="font-title-md text-title-md tracking-widest text-primary text-sm">Forever My Sister</span>
+</header>
+
+<!-- Mobile Top Bar -->
+<header class="md:hidden fixed top-0 left-0 w-full z-50 flex justify-between items-center px-container-padding h-16 bg-surface/40 backdrop-blur-xl border-b border-outline-variant/30 shadow-[0_4px_30px_rgba(123,84,85,0.1)]">
+  <button aria-label="Menu" class="text-primary hover:bg-primary-container/20 p-2 rounded-full transition-colors active:scale-95 duration-300 ease-out" id="menu-btn">
+    <span class="material-symbols-outlined">menu</span>
+  </button>
+  <h1 class="font-title-md text-title-md tracking-widest text-primary absolute left-1/2 transform -translate-x-1/2">Forever My Sister</h1>
+  <div class="w-10"></div>
+</header>
+
+<!-- Drawer (Mobile) -->
+<nav class="fixed top-0 left-0 h-full w-80 bg-surface z-[60] shadow-[20px_0_60px_rgba(123,84,85,0.1)] flex flex-col py-8 transform -translate-x-full transition-transform duration-500 cubic-bezier(0.4,0,0.2,1)" id="nav-drawer">
+  <div class="px-6 mb-8 flex flex-col items-start">
+    <div class="w-16 h-16 rounded-full overflow-hidden mb-4 border-2 border-primary/20 shadow-md">
+      <img alt="Sister Portrait" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt3rXw_nvF8W2l12cvpHCrB2UcaDRtlGtNUQgpAiqYXHCCe_Vy3phY9TEAs1U-6hd8TxRG9OVdYylmR3ce5lX-He0wrJMZXNuw0pkVE-f5fjCQuI-sWqDxV0f4Getdm4byz42m9lV_3YOI8b3GNmAfmxqkubef1Yo8OLu1IbldDVTUdDgSa5koovJvsraq6w122EXOfPMGFrI9qk3A_SK9vNcOBXBIz_TH8LghfgE_jAJfyr_2MgQ4M5GaOSAWKaNtFTSDeov25DU"/>
+    </div>
+    <h2 class="font-title-md text-title-md text-primary mb-1">Forever My Sister</h2>
+    <p class="font-body-sm text-body-sm text-on-surface-variant">A Digital Keepsake</p>
+    <span class="font-label-caps text-label-caps text-outline mt-2">Est. 1995</span>
+  </div>
+  <ul class="flex-1 overflow-y-auto">
+    <li class="mb-2">
+      <a class="flex items-center px-6 py-4 text-on-surface-variant hover:bg-secondary-container/20 transition-all mr-4 rounded-r-full" href="timeline.html">
+        <span class="material-symbols-outlined mr-4">home_max</span>
+        <span class="font-title-md text-title-md">Home</span>
+      </a>
+    </li>
+    <li class="mb-2">
+      <a class="flex items-center px-6 py-4 text-on-surface-variant hover:bg-secondary-container/20 transition-all mr-4 rounded-r-full" href="page1.html">
+        <span class="material-symbols-outlined mr-4">stars</span>
+        <span class="font-title-md text-title-md">Unique</span>
+      </a>
+    </li>
+    <li class="mb-2">
+      <a class="flex items-center px-6 py-4 text-on-surface-variant hover:bg-secondary-container/20 transition-all mr-4 rounded-r-full" href="page2.html">
+        <span class="material-symbols-outlined mr-4">favorite</span>
+        <span class="font-title-md text-title-md">Gallery</span>
+      </a>
+    </li>
+    <li class="mb-2">
+      <a class="flex items-center px-6 py-4 bg-primary-container/30 text-primary font-bold rounded-r-full mr-4" href="page3.html">
+        <span class="material-symbols-outlined mr-4" data-weight="fill">photo_library</span>
+        <span class="font-title-md text-title-md">Memories</span>
+      </a>
+    </li>
+    <li class="mb-2">
+      <a class="flex items-center px-6 py-4 text-on-surface-variant hover:bg-secondary-container/20 transition-all mr-4 rounded-r-full" href="page4.html">
+        <span class="material-symbols-outlined mr-4">mail</span>
+        <span class="font-title-md text-title-md">Letter</span>
+      </a>
+    </li>
+    <li class="mb-2">
+      <a class="flex items-center px-6 py-4 text-on-surface-variant hover:bg-secondary-container/20 transition-all mr-4 rounded-r-full" href="page5.html">
+        <span class="material-symbols-outlined mr-4">auto_awesome</span>
+        <span class="font-title-md text-title-md">Wishes</span>
+      </a>
+    </li>
+  </ul>
+</nav>
+<div class="fixed inset-0 bg-on-background/20 backdrop-blur-sm z-[55] hidden opacity-0 transition-opacity duration-300" id="drawer-backdrop"></div>
+
+<!-- Main Content -->
+<main class="pt-24 pb-32 md:pb-24 px-container-padding max-w-6xl mx-auto relative min-h-screen">
+  <!-- Header -->
+  <div class="text-center mb-10 mt-4">
+    <span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container/60 text-on-secondary-container font-label-caps text-label-caps mb-4 uppercase tracking-widest border border-outline-variant/50">Chapter III</span>
+    <h2 class="font-display-lg text-display-lg md:text-[56px] text-primary mb-3 opacity-90">Cherished Memories</h2>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mx-auto italic">A tapestry of moments woven with love, laughter, and the quiet beauty of sisterhood.</p>
+    <div class="w-12 h-px bg-primary/40 mx-auto mt-6"></div>
+  </div>
+
+  <!-- Photo Grid -->
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+    <!-- Item 1 -->
+    <div class="relative group overflow-hidden rounded-xl aspect-square shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+      <img alt="Sisters laughing" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjaaWCEjqjekoZZGTUho-BsTo-WoOOKdAwNrnuAh_Lb7-0Yfd4HArzv6RL5atrJFCpHh56W-t-DEV-GDfNU_FdNaEwEW6chDb1NazdQ9K1cxWwvldhmDF5U482ZHDzaWcJYTQniVQ-s89jJZ1Sq9cNBgqh-_eUOTs4O3iTvJsDNtLVzWRV0H3eQJ-K-Ba2qD9CUtbHjcTSKFP2wNMXnZJiFY41IZAvOL9h-lrClLiJO84yI-KYttu6PwkDRKQv5J5ylwI_kP7rZeI"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+      <div class="absolute bottom-0 left-0 w-full p-3 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+        <p class="font-body-sm text-body-sm text-on-surface font-medium">Childhood laughter</p>
+      </div>
+    </div>
+    <!-- Item 2 -->
+    <div class="relative group overflow-hidden rounded-xl aspect-[3/4] shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1 row-span-2">
+      <img alt="Sister portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCxZwAUo3k5GnUTwlIHFMurRidF91brvzzIfSyLi6T--URy0gGt8EbGpN2L0SpJpbof_6NDq9KPZf-FBbfIafX0N_1oXTyDkBRL6pBbyyAlwt9ePEB7qqNZEijL9jM56Rd8uiAoihw1oHJ8C4yWCYADNKEajzQQBDPVrlymLYGzBKfH5vwOyhOE9wa5hGQ2-2ZR81CHW2B7zPAjJhLGiNRev_JF9Um3uXaerkJMCmROUUUDwclL6KvuhJULNbrbqolnrn9pMSUAF8"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+      <div class="absolute bottom-0 left-0 w-full p-3 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+        <p class="font-body-sm text-body-sm text-on-surface font-medium">Timeless grace</p>
+      </div>
+    </div>
+    <!-- Item 3 -->
+    <div class="relative group overflow-hidden rounded-xl aspect-square shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+      <img alt="Sunset silhouette" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBr9HLvehWLSeoz0WWXbn9Nkke7BMo-gqV2cJeJRl6tHyJS0dOvFepoSmbpYuwKz-1KolqLE3CinZ1ZHdMAmwfOU1DX42ECL4GOmRdHb2VAzc7VjBGNG_mhdK-epZDKc1tnlC3ELNCNJFLN1dS-Rl7F8QkGZURZIh2WkYFpsNUgQ6qPCakcLMVYXOx20f3sHd_PnCR6Eeq964rvPAGkoosUaObVqkKvdukOAe3Qa8Z0I6lZQNk-p0Z582eV5MkS0GBdIw6loEjBDqw"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+      <div class="absolute bottom-0 left-0 w-full p-3 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+        <p class="font-body-sm text-body-sm text-on-surface font-medium">Golden hour glow</p>
+      </div>
+    </div>
+    <!-- Item 4 -->
+    <div class="relative group overflow-hidden rounded-xl aspect-square shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1 md:col-span-2">
+      <img alt="Sisters embrace" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvGWg93mvr2xPEuGS8xh5C7ZZqEL6xlZcHkHWWS4qy0IoicCOm7zOwYV1RQTiIC1pKodcW-cabtO0nfVFhiqe6-4iCOPOXxE_ZQS4eEK1ekI2cglOve054bAdNCYDEvxwJNN3SXHjB65Hie1JR8d-mIEB1MAucPLwilks6z4SlyQNvcIoZ4E14dk7DZxYN3E3cXRReH0Nz5xYFtaYz7R4m5edylOUEbnLXEL_vXyyjCmL8yJC_2ew6_pGvLuWPzJfxllNDk5dKYKE"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+      <div class="absolute bottom-0 left-0 w-full p-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+        <p class="font-body-sm text-body-sm text-on-surface font-medium">A sister's embrace</p>
+      </div>
+    </div>
+    <!-- Item 5 -->
+    <div class="relative group overflow-hidden rounded-xl aspect-[4/3] shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+      <img alt="Flowers" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0uj7_9QR_l8Qgk8ZHqy93OvCmuY5u9BzGrisgepdcpNyjofrZjqNk_M4HhDMJ47Yj-Q_Sy_Aj2yvtiuVKnzdjF94xKsJeOes7oEbLmHWQF53D6P4ucDBqnX17ECJjo4kDCixLE42a3-dejChb8atwrNA-CmBTEqfg81BULuvMA0N3gDxw582bwReeocmwT9UkHGhOhwcNUbOdpuRItBLxMpLF_CTKSXSBHt_PQ903v1rVdLPIdfQKl236oyQXFRScORrj3PtNUWnXA"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+      <div class="absolute bottom-0 left-0 w-full p-3 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+        <p class="font-body-sm text-body-sm text-on-surface font-medium">Wildflower days</p>
+      </div>
+    </div>
+    <!-- Item 6 -->
+    <div class="relative group overflow-hidden rounded-xl aspect-square shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+      <img alt="Thoughtful moment" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0uj-eb5LrKe7VquCFzfzRJnm08ISfo-dujE5JSyHaikYqZJHZHwh9iv-6bJk51hY5HchrUfPiNoDM0GIikiCKzaF4lkO9CjIvIFmO56YwDOrr-NvMBNHzpxk3W1Y-16SoBmXXmguwFX4jQFw-U--3WSZ9f42GVK6W1yGYI1wCv82IgRP9qu-UtbJCP9WMf6dadGOFd3vuY-QQq4yM2F-Wqy0Yy0wuUIaPJvikNMqITUEKeKrc9ktR0X48-wgvpHRHmk_OvzCjyr81A"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+      <div class="absolute bottom-0 left-0 w-full p-3 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+        <p class="font-body-sm text-body-sm text-on-surface font-medium">Quiet reflections</p>
+      </div>
+    </div>
+    <!-- Item 7 -->
+    <div class="relative group overflow-hidden rounded-xl aspect-square shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+      <img alt="Joyful smile" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0uiTCZ58VQdQwGcqSa56vx6vYvcw1xr1pHQu16Cdbmndh5LeSc5GaJMVDuk4U-5FM_KsdB4erK26MX1CHr7vBcD_pJCeQMpE0jicA2JY-FfIyKMJ1XldqM3gJGFXVKEqPFt58YdomUC6T8raJlr-pavKpTRYnHeXIEJYAdlozExGj4SSgY9RWs7g0irQTq8GoyQIdYU098mvuW2af3bi44sxXmy1FMUegtehH9HRoUiaOFVyzDI8wTRovjMx1YqSwrbgPiJM8ZQg"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+      <div class="absolute bottom-0 left-0 w-full p-3 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+        <p class="font-body-sm text-body-sm text-on-surface font-medium">Pure joy</p>
+      </div>
+    </div>
+    <!-- Item 8 -->
+    <div class="relative group overflow-hidden rounded-xl aspect-[4/3] shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+      <img alt="Gentle hands" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0ujjrvTAfwOVh_jPhLoFQOROU5uaQnPZkEHrpQTBAZfPOIdgCw5VpmKXP3in3n86ca5jDhJ-YIlxvyb1Bqxl3LFfSVJQgOkGX1UXQTXyWL-JFyUMYDVHZJib-BA9GdNm5PhONKQKOJJy93kRRW1kxIJTFQNCTYgpIq5Ix-iwFnK8AwcD3vsyhtRL6qS8yqdr9bs_ZzznXobLNWbFZz5ExZNtR5AqkbTtmSBZDyq8EOhp9mVjiro-fmDTFZRVh9C_ydZpqQ8orbKD"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+      <div class="absolute bottom-0 left-0 w-full p-3 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+        <p class="font-body-sm text-body-sm text-on-surface font-medium">Gentle care</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quote Section -->
+  <div class="mt-16 text-center max-w-2xl mx-auto">
+    <div class="bg-white/30 backdrop-blur-[16px] border border-primary/20 rounded-2xl p-8 md:p-12 shadow-[0_8px_32px_rgba(123,84,85,0.06)]">
+      <span class="font-display-lg text-display-lg text-primary/20 leading-none">"</span>
+      <p class="font-headline-lg text-headline-lg text-primary -mt-6 mb-4 italic">A sister is both your mirror — and your opposite.</p>
+      <p class="font-body-lg text-body-lg text-on-surface-variant">Every photograph holds a story, every glance a memory. These moments are the treasures of a lifetime.</p>
+    </div>
+  </div>
+</main>
+
+<!-- Bottom Nav (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-1 pb-8 pt-3 bg-surface/40 backdrop-blur-2xl border-t border-outline-variant/20 shadow-[0_-8px_32px_rgba(123,84,85,0.15)] rounded-t-xl">
+  <a href="timeline.html" class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:text-primary transition-all duration-500 group">
+    <span class="material-symbols-outlined text-[22px] group-active:scale-95 transition-transform" style="font-variation-settings: 'FILL' 0;">home_max</span>
+  </a>
+  <a href="page1.html" class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:text-primary transition-all duration-500 group">
+    <span class="material-symbols-outlined text-[22px] group-active:scale-95 transition-transform" style="font-variation-settings: 'FILL' 0;">stars</span>
+  </a>
+  <a href="page2.html" class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:text-primary transition-all duration-500 group">
+    <span class="material-symbols-outlined text-[22px] group-active:scale-95 transition-transform" style="font-variation-settings: 'FILL' 0;">favorite</span>
+  </a>
+  <a href="page3.html" class="flex flex-col items-center justify-center bg-primary-container/40 text-on-primary-container rounded-full p-[10px] shadow-[0_0_15px_rgba(123,84,85,0.3)] scale-110 transition-all duration-300 group">
+    <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">photo_library</span>
+  </a>
+  <a href="page4.html" class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:text-primary transition-all duration-500 group">
+    <span class="material-symbols-outlined text-[22px] group-active:scale-95 transition-transform" style="font-variation-settings: 'FILL' 0;">mail</span>
+  </a>
+  <a href="page5.html" class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:text-primary transition-all duration-500 group">
+    <span class="material-symbols-outlined text-[22px] group-active:scale-95 transition-transform" style="font-variation-settings: 'FILL' 0;">auto_awesome</span>
+  </a>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const menuBtn = document.getElementById('menu-btn');
+    if (!menuBtn) return;
+    const drawer = document.getElementById('nav-drawer');
+    const backdrop = document.getElementById('drawer-backdrop');
+    function toggleDrawer() {
+      const isOpen = !drawer.classList.contains('-translate-x-full');
+      if (isOpen) {
+        drawer.classList.add('-translate-x-full');
+        backdrop.classList.add('opacity-0');
+        setTimeout(() => backdrop.classList.add('hidden'), 300);
+      } else {
+        backdrop.classList.remove('hidden');
+        setTimeout(() => backdrop.classList.remove('opacity-0'), 10);
+        drawer.classList.remove('-translate-x-full');
+      }
+    }
+    menuBtn.addEventListener('click', toggleDrawer);
+    backdrop.addEventListener('click', toggleDrawer);
+  });
+</script>
+</body></html>
